@@ -2,8 +2,7 @@
 
 The files shipped in `data/` are **mock data**. They were generated from a flat ΛCDM model
 ($H_0 = 68$, $\Omega_m = 0.31$, $r_{\rm drag} = 147.1$ Mpc) plus Gaussian noise, in exactly
-the formats of the real datasets. They let the code run out of the box, but they are not
-suitable for science.
+the formats of the real datasets. 
 
 To run the real analysis, download the public datasets with the commands below, from the
 repository root. Each command overwrites the corresponding mock file, so no change to
