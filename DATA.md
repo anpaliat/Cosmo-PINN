@@ -81,5 +81,3 @@ Please cite the original data papers when you use the data:
 * SNe Ia: Pantheon+ (Scolnic et al. 2022, Brout et al. 2022), Union3 (Rubin et al. 2023),
   DES-SN5YR / Dovekie recalibration.
 
-**Do not commit the downloaded files.** They overwrite the mock files at the same paths,
-so `git status` will show them as modified.
